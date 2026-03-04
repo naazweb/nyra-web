@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-primary: #0f0a14;
+  --bg-secondary: #1a1025;
+  --bg-card: #201530;
+  --bg-card-hover: #2a1d40;
+  --accent-pink: #e8517a;
+  --accent-rose: #f06292;
+  --accent-deep: #c2185b;
+  --accent-lavender: #b39ddb;
+  --accent-soft: #fce4ec;
+  --text-primary: #f8f0ff;
+  --text-secondary: #c4a8d4;
+  --text-muted: #7a6a8a;
+  --border-subtle: rgba(232, 81, 122, 0.15);
+  --border-active: rgba(232, 81, 122, 0.5);
+  --glow-pink: 0 0 20px rgba(232, 81, 122, 0.3);
+  --glow-soft: 0 0 40px rgba(232, 81, 122, 0.15);
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: 'Inter', system-ui, sans-serif;
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
